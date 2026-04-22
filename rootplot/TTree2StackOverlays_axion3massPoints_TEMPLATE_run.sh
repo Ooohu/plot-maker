@@ -2,7 +2,7 @@
 mtags=(ma0093 ma011 ma0146 ma03 ma04 ma052 ma068 ma084 ma003)
 #mtags=(ma0093 ma0146 ma084)
 
-tags=(Run1FHC run2MCFHC Run2RHC Run3RHC         )
+#tags=(Run1FHC run2MCFHC Run2RHC Run3RHC         )
 Costags=(Run1EXT Run2aEXT Run2bEXT Run3Pre16880EXT)
 dtags=(Run1FHC Run2aFHC Run2bRHC Run3Pre16880RHC )
 
@@ -12,19 +12,23 @@ dtags=(Run1FHC Run2aFHC Run2bRHC Run3Pre16880RHC )
 
 #Costags=(JumboEXT JumboEXT JumboEXT JumboEXT JumboEXT JumboEXT JumboEXT)
 
-#tags=(Run1FHC)
+tags=(Run1FHC)
 #Costags=(Run1EXT)
 #dtags=(Run1FHC)
 
-template=TTree2StackOverlays_axion3massPoints_TEMPLATE.C
+#Normal version
+#template=TTree2StackOverlays_axion3massPoints_TEMPLATE.C
+
+#Axion spam version
+template=TTree2StackOverlays_axion3massPointsMultiAxions_TEMPLATE.C
 
 for i in "${!tags[@]}"; do
 
-  mtag=${mtags[3]}
+  mtag=${mtags[2]}
   tag=${tags[i]}
   dtag=${dtags[i]}
   costag=${Costags[i]}
-  out=TTree2StackOverlays_axion3massPoints_${tag}.C
+  out=${template%TEMPLATE.C}${tag}.C
 
 
   echo -e "Processing mass: ${mtag} tag: ${tag}\n"

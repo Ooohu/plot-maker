@@ -296,7 +296,6 @@ void TTree2StackOverlays_axion3massPoints_TEMPLATE(){//TEMPLATE key: Run1FHC
 		store[Label.Data()][temp_var.GetAxisLabel().Data()]["Total Backgrounds"] =
 		{ HistToCV(errorHist), HistToErr(errorHist) };
 
-
 		WriteJSON( JSONfileName.Data(), store);
 
 		ExportPNG_StackDataTwoSignal_wLabel(
@@ -304,6 +303,7 @@ void TTree2StackOverlays_axion3massPoints_TEMPLATE(){//TEMPLATE key: Run1FHC
 		histMap[(axiontag == "ma0093" || axiontag == "ma084") ? "ma0146" : axiontag.Data()],
 		histMap["ma084"]
 		}, hs, hdata, errorHist, leg, MakeSafeName(Label+temp_var.GetAxisLabel() ) + "__"+ MakeSuffix(Precut) , temp_var.GetAxisLabel(), Form("Events in %gPOT", PlotPOT), temp_var.GetIsLog());
+		
 //		ExportPNG_StackDataTwoSignal_wLabel({haxion0093, haxion0146, haxion084}, hs, hdata, errorHist, leg, MakeSafeName(Label+temp_var.GetAxisLabel() ) + "__"+ MakeSuffix(Precut) , temp_var.GetAxisLabel(), Form("Events in %gPOT", PlotPOT), temp_var.GetIsLog());
 		//ExportPNG_StackDataTwoSignal_wLabel({haxion0093, haxion0146, haxion084}, hs, hdata, errorHist, leg, MakeSafeName(Label+temp_var.GetAxisLabel() ) + "_CutTag"+ Precut.CountChar('&') , temp_var.GetAxisLabel(), Form("Events in %gPOT", PlotPOT), temp_var.GetIsLog());
 

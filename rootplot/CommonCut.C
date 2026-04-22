@@ -6,6 +6,7 @@
 TString GetCut(){
 	TString Precut = "reco_vertex_size==1";
 	Precut +="&&(reco_asso_tracks == 0 && reco_asso_showers == 2)";//2s0t
+//	Precut +="&&(reco_asso_tracks == 0 && reco_asso_showers == 1)";//1s0t
 	Precut +="&&( reco_vertex_dist_to_SCB > 2)";//SCB
 //	Precut +="&&( ((reco_shower_energy_max[0] + reco_shower_energy_max[1]) / sqrt(2.0*reco_shower_energy_max[0]*reco_shower_energy_max[1]*(1.0-(reco_shower_dirx[0]*reco_shower_dirx[1] + reco_shower_diry[0]*reco_shower_diry[1] + reco_shower_dirz[0]*reco_shower_dirz[1]))))<5)";//E/m < 5, high quality diphoton shower cut;
 //	Precut +="&&( Sum$(reco_flash_total_pe_in_beamgate) > 50)";//CutTag4
@@ -28,9 +29,9 @@ TString GetCut(){
 
 double ILikeThisPOT( Samples& mc){
 
-	double pot = mc.GetPOT();
+//	double pot = mc.GetPOT();
 //	double pot = 1e21;
-//	double pot = 2e21;  // expect this as the full POT
+	double pot = 2e21;  // expect this as the full POT
 	return pot;
 }
 

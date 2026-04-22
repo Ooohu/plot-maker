@@ -9,23 +9,21 @@ static const TString FDir_s="/pnfs/uboone/persistent/users/klin/MCC9/axions_loca
 static const TString TrainDir_s="/exp/uboone/app/users/klin/2024Jun_ub_AxionAnalysis/BDTTool/hellstroms_hive/hive/build_axion_general_v2/NuMIAllMC_2s0t_Jan2026/";
 //static const TString TrainDir_s="/exp/uboone/app/users/klin/2024Jun_ub_AxionAnalysis/BDTTool/hellstroms_hive/hive/build_axion_general_v2/NuMIRuns_Sys/";
 
-//Forget about light mass axion for now
-
-
-Samples LoadAxions011(TString mTag){
-    Samples axion("0.11 GeV Axion (RND)",
-                  "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma011_v1_zlt40m.root",
+Samples LoadAxions003(TString mTag){
+    Samples axion("0.03 GeV Axion (RND)",
+                  "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma003_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/46500.0);
-    axion.SetPlotStyle(kTeal, 0);
+    axion.SetScale(10000/49000.0);
+    axion.SetPlotStyle(kOrange, 0);
     axion.SetPOT(2e21);
 
-//    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionClassifier", "Axionma011");
-    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionAccurateClassifier", "Axionma011");
+    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionAccurateClassifier", "Axionma003");
+	axion.AddFriendViaTag_v2(TrainDir_s, "Pi0CosmicClassifier",			"Axionma003");
 
     return axion;
 };
+
 
 
 Samples LoadAxions0093(TString mTag){
@@ -33,13 +31,28 @@ Samples LoadAxions0093(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma0093_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/46500.0);
+    axion.SetScale(10000/49375.0);
     axion.SetPlotStyle(kOrange, 0);
     axion.SetPOT(2e21);
 
 //    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionClassifier", "Axionma0146");
     axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionAccurateClassifier", "Axionma0093");
 	axion.AddFriendViaTag_v2(TrainDir_s, "Pi0CosmicClassifier",			"Axionma0093");
+
+    return axion;
+};
+
+Samples LoadAxions011(TString mTag){
+    Samples axion("0.11 GeV Axion (RND)",
+                  "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma011_v1_zlt40m.root",
+                  "singlephotonana/vertex_tree", COMMONCUT_s);
+
+    axion.SetScale(10000/46500.0);
+    axion.SetPlotStyle(kCyan+2, 0);
+    axion.SetPOT(2e21);
+
+//    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionClassifier", "Axionma011");
+    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionAccurateClassifier", "Axionma011");
 
     return axion;
 };
@@ -68,8 +81,8 @@ Samples LoadAxions03(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma03_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/28850.0);
-    axion.SetPlotStyle(kTeal, 0);
+    axion.SetScale(10000/38850.0);
+    axion.SetPlotStyle(kViolet+1, 0);
     axion.SetPOT(2e21);
 
 //    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionClassifier", "Axionma03");
@@ -84,7 +97,7 @@ Samples LoadAxions04(TString mTag){
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
     axion.SetScale(10000/41580.0);
-    axion.SetPlotStyle(kTeal, 0);
+    axion.SetPlotStyle(kSpring+5, 0);
     axion.SetPOT(2e21);
 
 //    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionClassifier", "Axionma04");
@@ -99,7 +112,7 @@ Samples LoadAxions052(TString mTag){
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
     axion.SetScale(10000/41265.0);
-    axion.SetPlotStyle(kTeal, 0);
+    axion.SetPlotStyle(kAzure+2, 0);
     axion.SetPOT(2e21);
 
 //    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionClassifier", "Axionma052");
@@ -114,7 +127,7 @@ Samples LoadAxions068(TString mTag){
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
     axion.SetScale(10000/42680.0);
-    axion.SetPlotStyle(kTeal, 0);
+    axion.SetPlotStyle(kPink+6, 0);
     axion.SetPOT(2e21);
 
 //    axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionClassifier", "Axionma068");
