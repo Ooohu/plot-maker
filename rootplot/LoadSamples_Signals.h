@@ -15,7 +15,7 @@ Samples LoadAxions003(TString mTag){
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
     axion.SetScale(10000/49000.0);
-    axion.SetPlotStyle(kOrange, 0);
+    axion.SetPlotStyle(kYellow-7, 0);
     axion.SetPOT(2e21);
 
     axion.AddFriendViaTag_v2(TrainDir_s, mTag+"PionAccurateClassifier", "Axionma003");

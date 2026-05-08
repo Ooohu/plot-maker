@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-mtags=(ma0146 ma03 ma003 ma084)
+mtags=(ma0093 ma011 ma0146 ma03 ma04 ma052 ma068 ma084 ma003)
 
 
 #tags=(Run1FHCAll Run2MCFHCAll Run2RHCAll Run3bRHCAll Run4bRHCAll Run4cFHCAll Run5FHCAll)

@@ -8,6 +8,7 @@ std::vector< Vars> SetMultipleVars(){
 	//Vertex Foundamentals
 	Vars varRecoST("10*Ntracks + NShowers","10*reco_asso_tracks + reco_asso_showers", {60, 0, 60}, true);
     Vars varX("Reco Vertex X", "reco_vertex_x", {15,-20,270} );//LOGY - true
+    Vars varXFine("Reco Vertex X", "reco_vertex_x", {21,0,20} );//LOGY - true
     Vars varY("Reco Vertex Y", "reco_vertex_y", {15,-150,150});//LOGY - true
     Vars varZ("Reco Vertex Z", "reco_vertex_z", {15,-50,1100});//LOGY - true
     Vars varRecoFlash("Reco Flash Time [us]", "reco_flash_time[0]", {65, 0, 26});
@@ -46,6 +47,7 @@ std::vector< Vars> SetMultipleVars(){
 	//Diphoton Mother Special
     Vars varMass("Reco Invariant Mass [GeV]", "sqrt(2.0*reco_shower_energy_max[i_shr[0]]*reco_shower_energy_max[(i_shr[1])]*(1.0-(reco_shower_dirx[0]*reco_shower_dirx[1] + reco_shower_diry[0]*reco_shower_diry[1] + reco_shower_dirz[0]*reco_shower_dirz[1])))/1000", {8,0,0.4});
     Vars varMassC("Corrected Reco Invariant Mass [GeV]", "1.21*sqrt(2.0*reco_shower_energy_max[i_shr[0]]*reco_shower_energy_max[(i_shr[1])]*(1.0-(reco_shower_dirx[0]*reco_shower_dirx[1] + reco_shower_diry[0]*reco_shower_diry[1] + reco_shower_dirz[0]*reco_shower_dirz[1])))/1000", {8,0,0.4});
+    Vars varMassCL("Corrected Reco Invariant Mass [GeV] Logy", "1.21*sqrt(2.0*reco_shower_energy_max[i_shr[0]]*reco_shower_energy_max[(i_shr[1])]*(1.0-(reco_shower_dirx[0]*reco_shower_dirx[1] + reco_shower_diry[0]*reco_shower_diry[1] + reco_shower_dirz[0]*reco_shower_dirz[1])))/1000", {20,0,0.4}, true);
     Vars varMassCl("Corrected Reco Invariant Mass (Large) [GeV]", "1.21*sqrt(2.0*reco_shower_energy_max[i_shr[0]]*reco_shower_energy_max[(i_shr[1])]*(1.0-(reco_shower_dirx[0]*reco_shower_dirx[1] + reco_shower_diry[0]*reco_shower_diry[1] + reco_shower_dirz[0]*reco_shower_dirz[1])))/1000", {30,0,1.5});
 	Vars varEoverM("Total Shower Energy Over Inv. Mass","((reco_shower_energy_max[0] + reco_shower_energy_max[1]) / sqrt(2.0*reco_shower_energy_max[0]*reco_shower_energy_max[1]*(1.0-(reco_shower_dirx[0]*reco_shower_dirx[1] + reco_shower_diry[0]*reco_shower_diry[1] + reco_shower_dirz[0]*reco_shower_dirz[1]))))",{31,0,30});
 
@@ -71,7 +73,7 @@ std::vector< Vars> SetMultipleVars(){
 //	std::vector< Vars> allVars = {varAI};
 //	std::vector< Vars> allVars = {var_bdtPionAma0093L};
 //	std::vector< Vars> allVars = {var_bdtPionAma011L};
-//	std::vector< Vars> allVars = {var_bdtPionAma0146tL};
+//	std::vector< Vars> allVars = {var_bdtPionAma0146tL};//two bin
 //	std::vector< Vars> allVars = {var_bdtPionAma0146L};
 //	std::vector< Vars> allVars = {var_bdtPionAma03L};
 //	std::vector< Vars> allVars = {var_bdtPionAma04L};
@@ -79,13 +81,15 @@ std::vector< Vars> SetMultipleVars(){
 //	std::vector< Vars> allVars = {var_bdtPionAma068L};
 //	std::vector< Vars> allVars = {var_bdtPionAma084L};
 //	std::vector< Vars> allVars = {var_bdtPionAma0146L, var_bdtPionAma03L, var_bdtPionAma084L};
-//	std::vector< Vars> allVars = {var_bdtPionAma003L, var_bdtPionAma0146L, var_bdtPionAma03L, var_bdtPionAma04L, var_bdtPionAma052L, var_bdtPionAma068L, var_bdtPionAma084L, var_bdtPionAma011L};
+//	std::vector<Vars> allVars = {var_bdtPionAma0093L, var_bdtPionAma011L, var_bdtPionAma0146L, var_bdtPionAma03L, var_bdtPionAma04L, var_bdtPionAma052L, var_bdtPionAma068L, var_bdtPionAma084L};
+	std::vector<Vars> allVars = {var_bdtPionAMASSTAGL};
 //	std::vector< Vars> allVars = {varCosOpnAng};
 
-    std::vector< Vars> allVars = {varX};
+//    std::vector< Vars> allVars = {varXFine};
 //    std::vector< Vars> allVars = {varShrTheta1};
-//    std::vector< Vars> allVars = {varX,varY, varZ, varRecoFlash, varRecoST, varSubrun};
+//   std::vector< Vars> allVars = {varX,varY, varZ, varRecoFlash, varRecoST, varSubrun};
 //    std::vector< Vars> allVars = {varEoverM};
+//    std::vector< Vars> allVars = {varMassC};
 //    std::vector< Vars> allVars = {varShrKalmandEdx21, varShrKalmandEdx22, varAI, varNME, varNMP,  varNMBeta, varNMBetaL, varMass,  varMassC, varMassCl, varCosOpnAng, varShrCosBeta1,  varShrBeta1, varShrTheta1, varShrCosBeta2, varShrE1, varShrE1l,  varShrE2, var_photonl1, var_photonl1l, var_photonl2, var_photonl2l, var_yness1, var_yness2, varX,varY, varZ, varRecoFlash, varSubrun, var_bdtCosmicPionL, var_bdtPionAma0146L, varRecoST, varEoverM};
 
 

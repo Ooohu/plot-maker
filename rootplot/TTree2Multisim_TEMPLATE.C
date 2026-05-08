@@ -5,7 +5,7 @@
 #include <sstream>
 
 //#include "LoadSamples_sys.h"
-#include "LoadSamples_Full.h"
+#include "LoadSamples_Full.h"//for combined bkg files
 //#include "LoadSamples_Raw.h"
 #include "VarsList.C"
 
@@ -53,6 +53,7 @@ void TTree2Multisim_TEMPLATE(){
 	int Counter = 0;
 	for(Vars & temp_var : allVar){
 
+		std::cout << temp_var.GetAxisLabel() << std::endl;
 		if(NumUNIGenie>0){//GenieVariatinos
 			auto hists = makeHists_RDF(
 					sampleCV, temp_var, 
