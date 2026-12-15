@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 mtags=(ma0093 ma011 ma0146 ma03 ma04 ma052 ma068 ma084 ma003)
+#Manually update mtag# to apply the corresponding weight!
 
 
 #tags=(Run1FHCAll Run2MCFHCAll Run2RHCAll Run3bRHCAll Run4bRHCAll Run4cFHCAll Run5FHCAll)
@@ -28,7 +29,7 @@ template=TTree2Multisim_TEMPLATE.C
 for i in "${!tags[@]}"; do
 
   echo -e "Processing tag: ${tags}\n"
-  mtag=${mtags[0]}
+  mtag=${mtags[7]}
   tag=${tags[i]}
   nge=${NGe[i]}
   nre=${NRe[i]}

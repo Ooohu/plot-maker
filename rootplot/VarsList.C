@@ -82,15 +82,16 @@ std::vector< Vars> SetMultipleVars(){
 //	std::vector< Vars> allVars = {var_bdtPionAma084L};
 //	std::vector< Vars> allVars = {var_bdtPionAma0146L, var_bdtPionAma03L, var_bdtPionAma084L};
 //	std::vector<Vars> allVars = {var_bdtPionAma0093L, var_bdtPionAma011L, var_bdtPionAma0146L, var_bdtPionAma03L, var_bdtPionAma04L, var_bdtPionAma052L, var_bdtPionAma068L, var_bdtPionAma084L};
-	std::vector<Vars> allVars = {var_bdtPionAMASSTAGL};
+	std::vector<Vars> allVars = {var_bdtPionAma0146L};
 //	std::vector< Vars> allVars = {varCosOpnAng};
 
 //    std::vector< Vars> allVars = {varXFine};
 //    std::vector< Vars> allVars = {varShrTheta1};
+//    std::vector< Vars> allVars = {varSubrun};
 //   std::vector< Vars> allVars = {varX,varY, varZ, varRecoFlash, varRecoST, varSubrun};
 //    std::vector< Vars> allVars = {varEoverM};
 //    std::vector< Vars> allVars = {varMassC};
-//    std::vector< Vars> allVars = {varShrKalmandEdx21, varShrKalmandEdx22, varAI, varNME, varNMP,  varNMBeta, varNMBetaL, varMass,  varMassC, varMassCl, varCosOpnAng, varShrCosBeta1,  varShrBeta1, varShrTheta1, varShrCosBeta2, varShrE1, varShrE1l,  varShrE2, var_photonl1, var_photonl1l, var_photonl2, var_photonl2l, var_yness1, var_yness2, varX,varY, varZ, varRecoFlash, varSubrun, var_bdtCosmicPionL, var_bdtPionAma0146L, varRecoST, varEoverM};
+//    std::vector< Vars> allVars = {varShrKalmandEdx21, varShrKalmandEdx22, varAI, varNME, varNMP,  varNMBeta, varNMBetaL, varMass,  varMassC, varMassCl, varCosOpnAng, varShrCosBeta1,  varShrBeta1, varShrTheta1, varShrCosBeta2, varShrE1, varShrE1l,  varShrE2, var_photonl1, var_photonl1l, var_photonl2, var_photonl2l, var_yness1, var_yness2, varX,varY, varZ, varRecoFlash, varSubrun, var_bdtCosmicPionL, varRecoST, varEoverM};
 
 
 

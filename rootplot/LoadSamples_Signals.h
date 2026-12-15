@@ -14,7 +14,7 @@ Samples LoadAxions003(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma003_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/49000.0);
+    axion.SetScale(100000/49000.0);
     axion.SetPlotStyle(kYellow-7, 0);
     axion.SetPOT(2e21);
 
@@ -31,7 +31,7 @@ Samples LoadAxions0093(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma0093_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/49375.0);
+    axion.SetScale(100000/49375.0);
     axion.SetPlotStyle(kOrange, 0);
     axion.SetPOT(2e21);
 
@@ -47,7 +47,7 @@ Samples LoadAxions011(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma011_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/46500.0);
+    axion.SetScale(100000/46500.0);
     axion.SetPlotStyle(kCyan+2, 0);
     axion.SetPOT(2e21);
 
@@ -65,7 +65,7 @@ Samples LoadAxions0146(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma0146_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/35700.0);
+    axion.SetScale(100000/35700.0);
     axion.SetPlotStyle(kTeal, 0);
     axion.SetPOT(2e21);
 
@@ -81,7 +81,7 @@ Samples LoadAxions03(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma03_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/38850.0);
+    axion.SetScale(100000/38850.0);
     axion.SetPlotStyle(kViolet+1, 0);
     axion.SetPOT(2e21);
 
@@ -96,7 +96,7 @@ Samples LoadAxions04(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma04_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/41580.0);
+    axion.SetScale(100000/41580.0);
     axion.SetPlotStyle(kSpring+5, 0);
     axion.SetPOT(2e21);
 
@@ -111,7 +111,7 @@ Samples LoadAxions052(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma052_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/41265.0);
+    axion.SetScale(100000/41265.0);
     axion.SetPlotStyle(kAzure+2, 0);
     axion.SetPOT(2e21);
 
@@ -126,7 +126,7 @@ Samples LoadAxions068(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma068_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/42680.0);
+    axion.SetScale(100000/42680.0);
     axion.SetPlotStyle(kPink+6, 0);
     axion.SetPOT(2e21);
 
@@ -141,7 +141,7 @@ Samples LoadAxions084(TString mTag){
                   "/pnfs/uboone/persistent/users/klin/MCC9/axions_localgpvm_storage/singlemasspoint/axions_numiRun1_mesonmixing_ma084_v1_zlt40m.root",
                   "singlephotonana/vertex_tree", COMMONCUT_s);
 
-    axion.SetScale(10000/46800.0);
+    axion.SetScale(100000/46800.0);
     axion.SetPlotStyle(kMagenta, 0);
     axion.SetPOT(2e21);
 

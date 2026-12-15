@@ -8,9 +8,9 @@
 
 #include "LoadSamples_Signals.h"
 
-//#include "LoadSamples_Full.h"
+#include "LoadSamples_Full.h"
 
-#include "LoadSamples_Raw.h" //raw samples no 2s0t cut
+//#include "LoadSamples_Raw.h" //raw samples no 2s0t cut
 #include "VarsList.C"
 
 #include "CommonCut.C"
@@ -296,7 +296,7 @@ void TTree2StackOverlays_axion3massPoints_TEMPLATE(){//TEMPLATE key: Run1FHC
 		store[Label.Data()][temp_var.GetAxisLabel().Data()]["Total Backgrounds"] =
 		{ HistToCV(errorHist), HistToErr(errorHist) };
 
-		WriteJSON( JSONfileName.Data(), store);
+		if(allVar.size()==1) WriteJSON( JSONfileName.Data(), store);//can only save one variable..
 
 		ExportPNG_StackDataTwoSignal_wLabel(
 		{histMap["ma0093"], 

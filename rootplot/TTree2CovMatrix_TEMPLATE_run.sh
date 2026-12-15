@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 mtags=(ma0093 ma011 ma0146 ma03 ma04 ma052 ma068 ma084 ma003)
+#Manually update mtag# to apply the corresponding weight!
 
 tags=(CV_2s0t_6runs)
 #tags=(CV_2s0t_6runs R1_DetVarCV R2a_CVFHCOLD R2b_CVRHCOLD R3b_CV R4_CV R5_CV)
@@ -32,7 +33,7 @@ template=TTree2CovMatrix_TEMPLATE.C
 for i in "${!tags[@]}"; do
 
   echo -e "Processing tag: ${tags[i]}\n"
-  mtag=${mtags[0]}
+  mtag=${mtags[7]}
   tag=${tags[i]}
   f1=${File1[i]}
   f1a=${File1a[i]}

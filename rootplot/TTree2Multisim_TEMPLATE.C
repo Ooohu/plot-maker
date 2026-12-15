@@ -8,6 +8,7 @@
 #include "LoadSamples_Full.h"//for combined bkg files
 //#include "LoadSamples_Raw.h"
 #include "VarsList.C"
+//#include "VarsList_TEMPLATE.C"
 
 #include "CommonCut.C"
 

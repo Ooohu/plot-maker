@@ -171,6 +171,7 @@ using JSONStore =
       std::map<std::string,                // variable
         std::map<std::string, CVErr>>>;    // event
 
+//It will only record one distributions.
 void WriteJSON(const std::string& filename, const JSONStore& store) {
     std::ofstream out(filename);
     out << "{\n";
